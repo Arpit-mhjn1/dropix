@@ -12,6 +12,7 @@ Dropix is a premium, full-stack cloud file sharing web application. It features 
 - **Responsive Design:** Beautiful, fast, and mobile-friendly UI built with Tailwind CSS.
 - **Dark Mode:** Built-in dark mode support.
 - **3D Molecular DNA Hero Background:** Custom HTML5 Canvas 3D space-filling B-DNA double helix constrained to the above-the-fold hero section.
+- **Layered Glassmorphism UI:** Global frosted-glass ambient backdrop, translucent `backdrop-blur` cards and navigation bar, and a radial frosted veil behind the hero headline.
 
 ## Tech Stack
 
