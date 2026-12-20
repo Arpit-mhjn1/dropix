@@ -74,16 +74,16 @@
     <style type="text/tailwindcss">
         body {
             font-family: 'Manrope', sans-serif;
-            background-color: #E8E5DE;
+            background-color: #FFFFFF;
             color: #1B1B1A;
             @apply transition-colors duration-200;
         }
         body.dark {
             background-color: #1B1B1A;
-            color: #E8E5DE;
+            color: #F5F5F4;
         }
         .glass {
-            @apply bg-limestone-100/80 dark:bg-graphite-800/80 backdrop-blur-md border border-limestone-300/80 dark:border-graphite-700 shadow-xl;
+            @apply bg-white/80 dark:bg-graphite-800/80 backdrop-blur-md border border-neutral-200/80 dark:border-graphite-700 shadow-xl;
         }
     </style>
 </head>
@@ -92,13 +92,13 @@
       :class="{ 'dark': darkMode }">
 
     <!-- Navbar -->
-    <nav class="fixed w-full z-50 transition-all duration-300 bg-limestone-200/80 dark:bg-graphite-900/85 backdrop-blur-md border-b border-limestone-300/80 dark:border-graphite-700">
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/85 dark:bg-graphite-900/85 backdrop-blur-md border-b border-neutral-200/80 dark:border-graphite-700">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-16 items-center">
                 <div class="flex-shrink-0 flex items-center">
                     <a href="{{ url_for('index') }}" class="flex items-center gap-2.5">
                         <i class="fa-solid fa-cloud text-klein-600 dark:text-klein-400 text-2xl"></i>
-                        <span class="font-extrabold text-xl tracking-tight text-graphite-900 dark:text-limestone-200">Dropix</span>
+                        <span class="font-extrabold text-xl tracking-tight text-graphite-900 dark:text-white">Dropix</span>
                     </a>
                 </div>
                 
@@ -109,24 +109,24 @@
                         {% else %}
                             <a href="{{ url_for('dashboard') }}" class="text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Dashboard</a>
                         {% endif %}
-                        <div class="h-6 w-px bg-limestone-300 dark:bg-graphite-700"></div>
+                        <div class="h-6 w-px bg-neutral-200 dark:bg-graphite-700"></div>
                         <div class="flex items-center gap-3">
-                            <div class="w-8 h-8 rounded-full bg-klein-600 flex items-center justify-center text-limestone-50 font-bold shadow-sm">
+                            <div class="w-8 h-8 rounded-full bg-klein-600 flex items-center justify-center text-white font-bold shadow-sm">
                                 {{ current_user.username[0].upper() }}
                             </div>
-                            <span class="text-sm font-medium text-graphite-900 dark:text-limestone-200">{{ current_user.username }}</span>
+                            <span class="text-sm font-medium text-graphite-900 dark:text-white">{{ current_user.username }}</span>
                             <a href="{{ url_for('logout') }}" class="text-sm text-red-600 dark:text-red-400 hover:text-red-700 transition-colors ml-4"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
                         </div>
                     {% else %}
                         <a href="{{ url_for('index') }}#features" class="text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Features</a>
                         <a href="{{ url_for('index') }}#pricing" class="text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Pricing</a>
                         <a href="{{ url_for('login') }}" class="text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Log in</a>
-                        <a href="{{ url_for('register') }}" class="px-5 py-2 rounded-full bg-klein-600 hover:bg-klein-700 text-limestone-50 text-sm font-semibold transition-all shadow-lg shadow-klein-600/25 hover:shadow-klein-600/40 hover:-translate-y-0.5">Sign up</a>
+                        <a href="{{ url_for('register') }}" class="px-5 py-2 rounded-full bg-klein-600 hover:bg-klein-700 text-white text-sm font-semibold transition-all shadow-lg shadow-klein-600/25 hover:shadow-klein-600/40 hover:-translate-y-0.5">Sign up</a>
                     {% endif %}
                     
                     <!-- Dark Mode Toggle -->
-                    <button @click="darkMode = !darkMode" class="p-2 rounded-full text-graphite-600 dark:text-limestone-200 hover:bg-limestone-300/60 dark:hover:bg-graphite-800 transition-colors focus:outline-none">
-                        <i class="fa-solid" :class="darkMode ? 'fa-sun text-limestone-200' : 'fa-moon text-graphite-900'"></i>
+                    <button @click="darkMode = !darkMode" class="p-2 rounded-full text-graphite-600 dark:text-white hover:bg-neutral-100 dark:hover:bg-graphite-800 transition-colors focus:outline-none">
+                        <i class="fa-solid" :class="darkMode ? 'fa-sun text-white' : 'fa-moon text-graphite-900'"></i>
                     </button>
                 </div>
             </div>

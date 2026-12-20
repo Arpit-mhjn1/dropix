@@ -26,38 +26,38 @@
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style type="text/tailwindcss">
-        body { font-family: 'Manrope', sans-serif; background-color: #E8E5DE; color: #1B1B1A; }
-        .glass { @apply bg-limestone-100/85 backdrop-blur-md border border-limestone-300 shadow-xl; }
+        body { font-family: 'Manrope', sans-serif; background-color: #FFFFFF; color: #1B1B1A; }
+        .glass { @apply bg-white/85 backdrop-blur-md border border-neutral-200 shadow-xl; }
     </style>
 </head>
-<body class="min-h-screen flex items-center justify-center p-4 bg-limestone-200 bg-[radial-gradient(#B8B3A7_1px,transparent_1px)] [background-size:24px_24px]">
+<body class="min-h-screen flex items-center justify-center p-4 bg-white bg-[radial-gradient(#E5E5E5_1px,transparent_1px)] [background-size:24px_24px]">
     
     <div class="max-w-md w-full glass rounded-2xl p-8 text-center relative overflow-hidden">
         <!-- Decoration -->
         <div class="absolute -top-10 -right-10 w-32 h-32 bg-klein-600/15 rounded-full blur-2xl opacity-70"></div>
-        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-limestone-50 rounded-full blur-2xl opacity-70"></div>
+        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-neutral-100 rounded-full blur-2xl opacity-70"></div>
         
         <div class="relative z-10">
             <div class="w-20 h-20 bg-klein-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg shadow-klein-600/30">
                 {% if file.file_type in ['jpg', 'jpeg', 'png', 'gif', 'svg'] %}
-                    <i class="fa-solid fa-image text-limestone-50 text-3xl"></i>
+                    <i class="fa-solid fa-image text-white text-3xl"></i>
                 {% elif file.file_type in ['pdf'] %}
-                    <i class="fa-solid fa-file-pdf text-limestone-50 text-3xl"></i>
+                    <i class="fa-solid fa-file-pdf text-white text-3xl"></i>
                 {% elif file.file_type in ['mp4', 'avi', 'mov'] %}
-                    <i class="fa-solid fa-video text-limestone-50 text-3xl"></i>
+                    <i class="fa-solid fa-video text-white text-3xl"></i>
                 {% else %}
-                    <i class="fa-solid fa-file text-limestone-50 text-3xl"></i>
+                    <i class="fa-solid fa-file text-white text-3xl"></i>
                 {% endif %}
             </div>
             
             <h1 class="text-xl font-extrabold text-graphite-900 mb-2 truncate" title="{{ file.original_filename }}">{{ file.original_filename }}</h1>
             <p class="text-graphite-500 text-sm mb-8">Size: {{ file.file_size|format_size }} • Shared by: {{ file.owner.username }}</p>
             
-            <a href="{{ url_for('download_shared', share_link=file.share_link) }}" class="block w-full py-3 px-4 bg-klein-600 hover:bg-klein-700 text-limestone-50 rounded-xl font-semibold transition-all shadow-md shadow-klein-600/25 hover:shadow-lg hover:-translate-y-0.5">
+            <a href="{{ url_for('download_shared', share_link=file.share_link) }}" class="block w-full py-3 px-4 bg-klein-600 hover:bg-klein-700 text-white rounded-xl font-semibold transition-all shadow-md shadow-klein-600/25 hover:shadow-lg hover:-translate-y-0.5">
                 <i class="fa-solid fa-download mr-2"></i> Download File
             </a>
             
-            <div class="mt-8 pt-6 border-t border-limestone-300">
+            <div class="mt-8 pt-6 border-t border-neutral-200">
                 <a href="{{ url_for('index') }}" class="text-sm text-graphite-500 hover:text-klein-600 transition-colors flex items-center justify-center gap-2">
                     <i class="fa-solid fa-cloud text-klein-600"></i> Powered by Dropix
                 </a>
