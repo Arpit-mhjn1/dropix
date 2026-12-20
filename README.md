@@ -13,12 +13,13 @@ Dropix is a premium, full-stack cloud file sharing web application. It features 
 - **Dark Mode:** Built-in dark mode support.
 - **3D Molecular DNA Hero Background:** Custom HTML5 Canvas 3D space-filling B-DNA double helix constrained to the above-the-fold hero section.
 - **Layered Glassmorphism UI:** Global frosted-glass ambient backdrop, translucent `backdrop-blur` cards and navigation bar, and a radial frosted veil behind the hero headline.
+- **Refined Design System:** Built with a cohesive White (`#FFFFFF`), Graphite (`#1B1B1A`), and Klein Blue (`#1F3BFF`) palette paired with Google Fonts **Manrope** and bold/italic hero typography.
 
 ## Tech Stack
 
 - **Backend:** Python, Flask, Flask-SQLAlchemy, Flask-Login, Werkzeug
 - **Database:** SQLite (Easily swappable to PostgreSQL/MySQL via SQLAlchemy)
-- **Frontend:** HTML5, CSS3, Tailwind CSS (via CDN), Alpine.js (via CDN), FontAwesome
+- **Frontend:** HTML5, CSS3, Tailwind CSS (via CDN), Alpine.js (via CDN), FontAwesome, Google Fonts (Manrope)
 
 ## Prerequisites
 
