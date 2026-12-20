@@ -3,39 +3,39 @@
 {% block content %}
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
     <div class="mb-8">
-        <h1 class="text-2xl font-bold text-slate-900 dark:text-white">Admin Dashboard</h1>
-        <p class="text-sm text-slate-500 dark:text-slate-400">System overview and management</p>
+        <h1 class="text-2xl font-extrabold text-graphite-900 dark:text-limestone-200">Admin Dashboard</h1>
+        <p class="text-sm text-graphite-500 dark:text-graphite-300">System overview and management</p>
     </div>
 
     <!-- Stats Cards -->
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
         <div class="glass p-6 rounded-2xl flex items-center gap-4">
-            <div class="w-14 h-14 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600 dark:text-blue-400">
+            <div class="w-14 h-14 rounded-full bg-klein-600/10 dark:bg-klein-600/20 flex items-center justify-center text-klein-600 dark:text-klein-400">
                 <i class="fa-solid fa-users text-2xl"></i>
             </div>
             <div>
-                <p class="text-sm font-medium text-slate-500 dark:text-slate-400">Total Users</p>
-                <p class="text-2xl font-bold text-slate-900 dark:text-white">{{ total_users }}</p>
+                <p class="text-sm font-medium text-graphite-500 dark:text-graphite-300">Total Users</p>
+                <p class="text-2xl font-extrabold text-graphite-900 dark:text-limestone-200">{{ total_users }}</p>
             </div>
         </div>
         
         <div class="glass p-6 rounded-2xl flex items-center gap-4">
-            <div class="w-14 h-14 rounded-full bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center text-purple-600 dark:text-purple-400">
+            <div class="w-14 h-14 rounded-full bg-graphite-900 dark:bg-limestone-200 flex items-center justify-center text-limestone-200 dark:text-graphite-900">
                 <i class="fa-solid fa-file text-2xl"></i>
             </div>
             <div>
-                <p class="text-sm font-medium text-slate-500 dark:text-slate-400">Total Files</p>
-                <p class="text-2xl font-bold text-slate-900 dark:text-white">{{ total_files }}</p>
+                <p class="text-sm font-medium text-graphite-500 dark:text-graphite-300">Total Files</p>
+                <p class="text-2xl font-extrabold text-graphite-900 dark:text-limestone-200">{{ total_files }}</p>
             </div>
         </div>
         
         <div class="glass p-6 rounded-2xl flex items-center gap-4">
-            <div class="w-14 h-14 rounded-full bg-green-100 dark:bg-green-900/30 flex items-center justify-center text-green-600 dark:text-green-400">
+            <div class="w-14 h-14 rounded-full bg-klein-600 flex items-center justify-center text-limestone-50 shadow-md shadow-klein-600/25">
                 <i class="fa-solid fa-hard-drive text-2xl"></i>
             </div>
             <div>
-                <p class="text-sm font-medium text-slate-500 dark:text-slate-400">Storage Used</p>
-                <p class="text-2xl font-bold text-slate-900 dark:text-white">{{ total_storage|format_size }}</p>
+                <p class="text-sm font-medium text-graphite-500 dark:text-graphite-300">Storage Used</p>
+                <p class="text-2xl font-extrabold text-graphite-900 dark:text-limestone-200">{{ total_storage|format_size }}</p>
             </div>
         </div>
     </div>
@@ -43,36 +43,36 @@
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
         <!-- Recent Users -->
         <div class="glass rounded-2xl overflow-hidden flex flex-col">
-            <div class="p-6 border-b border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-800/50">
-                <h2 class="text-lg font-semibold text-slate-900 dark:text-white">Recent Users</h2>
+            <div class="p-6 border-b border-limestone-300 dark:border-graphite-700 bg-limestone-200/60 dark:bg-graphite-900/60">
+                <h2 class="text-lg font-bold text-graphite-900 dark:text-limestone-200">Recent Users</h2>
             </div>
             <div class="flex-1 overflow-x-auto">
-                <table class="w-full text-left text-sm text-slate-500 dark:text-slate-400">
-                    <thead class="text-xs text-slate-700 dark:text-slate-300 uppercase bg-slate-50 dark:bg-slate-800/80">
+                <table class="w-full text-left text-sm text-graphite-500 dark:text-graphite-300">
+                    <thead class="text-xs text-graphite-900 dark:text-limestone-200 uppercase bg-limestone-200/80 dark:bg-graphite-900/80">
                         <tr>
-                            <th scope="col" class="px-6 py-3 font-medium">User</th>
-                            <th scope="col" class="px-6 py-3 font-medium">Role</th>
-                            <th scope="col" class="px-6 py-3 font-medium">Joined</th>
+                            <th scope="col" class="px-6 py-3 font-semibold">User</th>
+                            <th scope="col" class="px-6 py-3 font-semibold">Role</th>
+                            <th scope="col" class="px-6 py-3 font-semibold">Joined</th>
                         </tr>
                     </thead>
                     <tbody>
                         {% for user in recent_users %}
-                        <tr class="border-t border-slate-200 dark:border-slate-700">
+                        <tr class="border-t border-limestone-300 dark:border-graphite-700">
                             <td class="px-6 py-4">
                                 <div class="flex items-center gap-3">
-                                    <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-primary-400 to-indigo-500 flex items-center justify-center text-white font-bold text-xs">
+                                    <div class="w-8 h-8 rounded-full bg-klein-600 flex items-center justify-center text-limestone-50 font-bold text-xs">
                                         {{ user.username[0].upper() }}
                                     </div>
                                     <div>
-                                        <p class="font-medium text-slate-900 dark:text-white">{{ user.username }}</p>
-                                        <p class="text-xs text-slate-500">{{ user.email }}</p>
+                                        <p class="font-semibold text-graphite-900 dark:text-limestone-200">{{ user.username }}</p>
+                                        <p class="text-xs text-graphite-500 dark:text-graphite-400">{{ user.email }}</p>
                                     </div>
                                 </div>
                             </td>
                             <td class="px-6 py-4">
-                                <span class="px-2.5 py-1 rounded-full text-xs font-medium 
-                                    {% if user.role == 'admin' %}bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-400
-                                    {% else %}bg-slate-100 text-slate-800 dark:bg-slate-700 dark:text-slate-300{% endif %}">
+                                <span class="px-2.5 py-1 rounded-full text-xs font-semibold 
+                                    {% if user.role == 'admin' %}bg-klein-600/15 text-klein-600 dark:bg-klein-600/25 dark:text-klein-400
+                                    {% else %}bg-limestone-300/70 text-graphite-900 dark:bg-graphite-700 dark:text-limestone-200{% endif %}">
                                     {{ user.role }}
                                 </span>
                             </td>
@@ -86,22 +86,22 @@
 
         <!-- Recent Files -->
         <div class="glass rounded-2xl overflow-hidden flex flex-col">
-            <div class="p-6 border-b border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-800/50">
-                <h2 class="text-lg font-semibold text-slate-900 dark:text-white">Recent Uploads</h2>
+            <div class="p-6 border-b border-limestone-300 dark:border-graphite-700 bg-limestone-200/60 dark:bg-graphite-900/60">
+                <h2 class="text-lg font-bold text-graphite-900 dark:text-limestone-200">Recent Uploads</h2>
             </div>
             <div class="flex-1 overflow-x-auto">
-                <table class="w-full text-left text-sm text-slate-500 dark:text-slate-400">
-                    <thead class="text-xs text-slate-700 dark:text-slate-300 uppercase bg-slate-50 dark:bg-slate-800/80">
+                <table class="w-full text-left text-sm text-graphite-500 dark:text-graphite-300">
+                    <thead class="text-xs text-graphite-900 dark:text-limestone-200 uppercase bg-limestone-200/80 dark:bg-graphite-900/80">
                         <tr>
-                            <th scope="col" class="px-6 py-3 font-medium">File Name</th>
-                            <th scope="col" class="px-6 py-3 font-medium">Size</th>
-                            <th scope="col" class="px-6 py-3 font-medium">Uploaded By</th>
+                            <th scope="col" class="px-6 py-3 font-semibold">File Name</th>
+                            <th scope="col" class="px-6 py-3 font-semibold">Size</th>
+                            <th scope="col" class="px-6 py-3 font-semibold">Uploaded By</th>
                         </tr>
                     </thead>
                     <tbody>
                         {% for file in recent_files %}
-                        <tr class="border-t border-slate-200 dark:border-slate-700">
-                            <td class="px-6 py-4 font-medium text-slate-900 dark:text-white truncate max-w-[150px]">
+                        <tr class="border-t border-limestone-300 dark:border-graphite-700">
+                            <td class="px-6 py-4 font-medium text-graphite-900 dark:text-limestone-200 truncate max-w-[150px]">
                                 {{ file.original_filename }}
                             </td>
                             <td class="px-6 py-4">{{ file.file_size|format_size }}</td>
