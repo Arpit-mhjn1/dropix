@@ -2,19 +2,20 @@
 
 {% block content %}
 <!-- Hero Section -->
-<section class="relative overflow-hidden pt-24 pb-32 bg-white dark:bg-graphite-900 transition-colors duration-200">
-    <!-- Clean architectural dot grid & subtle Klein Blue ambient glow -->
-    <div class="absolute inset-0 -z-20 opacity-45 dark:opacity-20 bg-[radial-gradient(#E5E5E5_1px,transparent_1px)] dark:bg-[radial-gradient(#3D3D3A_1px,transparent_1px)] [background-size:24px_24px]"></div>
-    <div class="absolute top-16 left-10 -z-10 w-80 h-80 bg-klein-100 dark:bg-graphite-800 rounded-full filter blur-3xl opacity-45"></div>
-    <div class="absolute top-32 right-10 -z-10 w-72 h-72 bg-klein-600/10 dark:bg-klein-600/20 rounded-full filter blur-3xl opacity-60"></div>
+<section class="relative overflow-hidden pt-24 pb-32">
+    <!-- Subtle architectural dot overlay over global glassmorphism background -->
+    <div class="absolute inset-0 -z-10 opacity-35 dark:opacity-15 bg-[radial-gradient(#B8B3A7_1px,transparent_1px)] dark:bg-[radial-gradient(#3D3D3A_1px,transparent_1px)] [background-size:24px_24px]"></div>
 
     <!-- DNA Strand Background (constrained to above-the-fold hero portion) -->
     <div id="dna-bg-wrapper" aria-hidden="true"
          class="absolute top-0 inset-x-0 z-0 h-[550px] overflow-hidden pointer-events-none"
          style="-webkit-mask-image: linear-gradient(to bottom, black 0%, black 75%, transparent 100%); mask-image: linear-gradient(to bottom, black 0%, black 75%, transparent 100%);">
         <canvas id="dna-bg-canvas"
-                class="w-full h-full opacity-50 dark:opacity-60"
-                style="-webkit-mask-image: radial-gradient(ellipse 46% 42% at 50% 46%, rgba(0,0,0,0.20) 0%, rgba(0,0,0,0.68) 58%, rgba(0,0,0,1) 100%); mask-image: radial-gradient(ellipse 46% 42% at 50% 46%, rgba(0,0,0,0.20) 0%, rgba(0,0,0,0.68) 58%, rgba(0,0,0,1) 100%);"></canvas>
+                class="w-full h-full opacity-55 dark:opacity-65"
+                style="-webkit-mask-image: radial-gradient(ellipse 46% 42% at 50% 46%, rgba(0,0,0,0.32) 0%, rgba(0,0,0,0.75) 58%, rgba(0,0,0,1) 100%); mask-image: radial-gradient(ellipse 46% 42% at 50% 46%, rgba(0,0,0,0.32) 0%, rgba(0,0,0,0.75) 58%, rgba(0,0,0,1) 100%);"></canvas>
+        <!-- Frosted glass optical veil softening the DNA directly behind hero typography -->
+        <div class="absolute inset-0 bg-white/30 dark:bg-graphite-900/35 backdrop-blur-[7px] backdrop-saturate-150"
+             style="-webkit-mask-image: radial-gradient(ellipse 52% 46% at 50% 45%, black 0%, rgba(0,0,0,0.6) 55%, transparent 100%); mask-image: radial-gradient(ellipse 52% 46% at 50% 45%, black 0%, rgba(0,0,0,0.6) 55%, transparent 100%);"></div>
     </div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -29,43 +30,43 @@
                 <a href="{{ url_for('register') }}" class="px-8 py-4 rounded-full bg-klein-600 hover:bg-klein-700 text-white text-lg font-semibold transition-all shadow-lg shadow-klein-600/25 hover:shadow-klein-600/40 hover:-translate-y-1">
                     Get Started for Free
                 </a>
-                <a href="#features" class="px-8 py-4 rounded-full bg-white dark:bg-graphite-800 border border-neutral-200 dark:border-graphite-700 text-graphite-900 dark:text-white text-lg font-semibold hover:bg-neutral-50 dark:hover:bg-graphite-700 transition-all shadow-sm hover:shadow-md">
+                <a href="#features" class="px-8 py-4 rounded-full bg-white/55 dark:bg-graphite-800/55 backdrop-blur-xl border border-white/80 dark:border-white/15 text-graphite-900 dark:text-white text-lg font-semibold hover:bg-white/80 dark:hover:bg-graphite-700/70 transition-all shadow-sm hover:shadow-md">
                     Explore Features
                 </a>
             </div>
             
             <!-- App Preview -->
             <div id="hero-app-preview" class="mt-20 relative mx-auto w-full max-w-5xl">
-                <div class="rounded-2xl border border-neutral-200 dark:border-graphite-700 shadow-2xl overflow-hidden glass">
-                    <div class="bg-neutral-100/90 dark:bg-graphite-900/90 border-b border-neutral-200 dark:border-graphite-700 px-4 py-3 flex items-center gap-2">
+                <div class="rounded-2xl overflow-hidden glass">
+                    <div class="bg-white/40 dark:bg-graphite-900/50 border-b border-white/60 dark:border-white/10 px-4 py-3 flex items-center gap-2 backdrop-blur-md">
                         <div class="w-3 h-3 rounded-full bg-graphite-400/50"></div>
                         <div class="w-3 h-3 rounded-full bg-graphite-400/50"></div>
                         <div class="w-3 h-3 rounded-full bg-klein-600"></div>
                     </div>
-                    <div class="p-4 md:p-8 grid grid-cols-4 gap-6 bg-white/80 dark:bg-graphite-900/70">
+                    <div class="p-4 md:p-8 grid grid-cols-4 gap-6 bg-white/35 dark:bg-graphite-900/45 backdrop-blur-md">
                         <div class="col-span-1 hidden md:block space-y-4">
-                            <div class="h-8 bg-neutral-200/80 dark:bg-graphite-800 rounded-md w-3/4"></div>
-                            <div class="h-4 bg-neutral-200/70 dark:bg-graphite-800 rounded-md w-1/2"></div>
-                            <div class="h-4 bg-neutral-200/70 dark:bg-graphite-800 rounded-md w-2/3"></div>
-                            <div class="h-4 bg-neutral-200/70 dark:bg-graphite-800 rounded-md w-1/2"></div>
+                            <div class="h-8 bg-white/65 dark:bg-graphite-800/70 rounded-md w-3/4"></div>
+                            <div class="h-4 bg-white/55 dark:bg-graphite-800/60 rounded-md w-1/2"></div>
+                            <div class="h-4 bg-white/55 dark:bg-graphite-800/60 rounded-md w-2/3"></div>
+                            <div class="h-4 bg-white/55 dark:bg-graphite-800/60 rounded-md w-1/2"></div>
                         </div>
                         <div class="col-span-4 md:col-span-3 space-y-6">
                             <div class="flex justify-between items-center">
-                                <div class="h-8 bg-neutral-200/80 dark:bg-graphite-800 rounded-md w-1/4"></div>
-                                <div class="h-10 bg-klein-600/15 border border-klein-600/30 rounded-full w-32"></div>
+                                <div class="h-8 bg-white/65 dark:bg-graphite-800/70 rounded-md w-1/4"></div>
+                                <div class="h-10 bg-klein-600/15 border border-klein-600/30 rounded-full w-32 backdrop-blur-sm"></div>
                             </div>
                             <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                                <div class="aspect-square bg-neutral-50 dark:bg-graphite-800 rounded-xl border border-neutral-200 dark:border-graphite-700 flex flex-col items-center justify-center gap-2">
+                                <div class="aspect-square bg-white/55 dark:bg-graphite-800/55 rounded-xl border border-white/70 dark:border-white/10 backdrop-blur-md flex flex-col items-center justify-center gap-2 shadow-sm">
                                     <i class="fa-solid fa-file-pdf text-4xl text-graphite-700 dark:text-neutral-300"></i>
-                                    <div class="h-2 w-16 bg-neutral-200 dark:bg-graphite-700 rounded"></div>
+                                    <div class="h-2 w-16 bg-graphite-300/50 dark:bg-graphite-700 rounded"></div>
                                 </div>
-                                <div class="aspect-square bg-neutral-50 dark:bg-graphite-800 rounded-xl border border-neutral-200 dark:border-graphite-700 flex flex-col items-center justify-center gap-2">
+                                <div class="aspect-square bg-white/55 dark:bg-graphite-800/55 rounded-xl border border-white/70 dark:border-white/10 backdrop-blur-md flex flex-col items-center justify-center gap-2 shadow-sm">
                                     <i class="fa-solid fa-image text-4xl text-klein-600 dark:text-klein-400"></i>
-                                    <div class="h-2 w-20 bg-neutral-200 dark:bg-graphite-700 rounded"></div>
+                                    <div class="h-2 w-20 bg-graphite-300/50 dark:bg-graphite-700 rounded"></div>
                                 </div>
-                                <div class="aspect-square bg-neutral-50 dark:bg-graphite-800 rounded-xl border border-neutral-200 dark:border-graphite-700 flex flex-col items-center justify-center gap-2">
+                                <div class="aspect-square bg-white/55 dark:bg-graphite-800/55 rounded-xl border border-white/70 dark:border-white/10 backdrop-blur-md flex flex-col items-center justify-center gap-2 shadow-sm">
                                     <i class="fa-solid fa-folder text-4xl text-graphite-500 dark:text-neutral-400"></i>
-                                    <div class="h-2 w-12 bg-neutral-200 dark:bg-graphite-700 rounded"></div>
+                                    <div class="h-2 w-12 bg-graphite-300/50 dark:bg-graphite-700 rounded"></div>
                                 </div>
                             </div>
                         </div>
@@ -77,7 +78,7 @@
 </section>
 
 <!-- Features Section -->
-<section id="features" class="py-24 bg-neutral-50 dark:bg-graphite-950 border-t border-neutral-200 dark:border-graphite-700 transition-colors duration-200">
+<section id="features" class="py-24 bg-white/30 dark:bg-graphite-950/40 backdrop-blur-2xl border-t border-white/60 dark:border-white/10 transition-colors duration-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
             <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-graphite-900 dark:text-white mb-4">Everything you need to manage files</h2>
@@ -86,7 +87,7 @@
         
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             <!-- Feature 1 -->
-            <div class="p-8 rounded-2xl bg-white dark:bg-graphite-800/75 border border-neutral-200 dark:border-graphite-700 hover:border-klein-600/40 hover:shadow-xl transition-all group">
+            <div class="p-8 rounded-2xl glass hover:border-klein-600/40 hover:-translate-y-1 transition-all group">
                 <div class="w-14 h-14 rounded-xl bg-klein-600/10 dark:bg-klein-600/20 flex items-center justify-center text-klein-600 dark:text-klein-400 mb-6 group-hover:scale-110 transition-transform">
                     <i class="fa-solid fa-shield-halved text-2xl"></i>
                 </div>
@@ -95,7 +96,7 @@
             </div>
             
             <!-- Feature 2 -->
-            <div class="p-8 rounded-2xl bg-white dark:bg-graphite-800/75 border border-neutral-200 dark:border-graphite-700 hover:border-klein-600/40 hover:shadow-xl transition-all group">
+            <div class="p-8 rounded-2xl glass hover:border-klein-600/40 hover:-translate-y-1 transition-all group">
                 <div class="w-14 h-14 rounded-xl bg-graphite-900 dark:bg-white flex items-center justify-center text-white dark:text-graphite-900 mb-6 group-hover:scale-110 transition-transform">
                     <i class="fa-solid fa-share-nodes text-2xl"></i>
                 </div>
@@ -104,7 +105,7 @@
             </div>
             
             <!-- Feature 3 -->
-            <div class="p-8 rounded-2xl bg-white dark:bg-graphite-800/75 border border-neutral-200 dark:border-graphite-700 hover:border-klein-600/40 hover:shadow-xl transition-all group">
+            <div class="p-8 rounded-2xl glass hover:border-klein-600/40 hover:-translate-y-1 transition-all group">
                 <div class="w-14 h-14 rounded-xl bg-klein-600 flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform shadow-md shadow-klein-600/25">
                     <i class="fa-solid fa-bolt text-2xl"></i>
                 </div>
@@ -116,7 +117,8 @@
 </section>
 
 <!-- CTA Section -->
-<section class="py-24 relative overflow-hidden bg-graphite-900 dark:bg-graphite-950 border-t border-graphite-700">
+<section class="py-24 relative overflow-hidden bg-graphite-900/90 dark:bg-graphite-950/90 backdrop-blur-2xl border-t border-white/10">
+    <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[520px] h-[260px] rounded-full bg-klein-600/25 blur-[90px] pointer-events-none"></div>
     <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#5C5B57_1px,transparent_1px)] [background-size:22px_22px]"></div>
     <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
         <h2 class="text-4xl font-extrabold tracking-tight text-white mb-6">Ready to take control of your files?</h2>

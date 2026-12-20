@@ -83,7 +83,11 @@
             color: #F5F5F4;
         }
         .glass {
-            @apply bg-white/80 dark:bg-graphite-800/80 backdrop-blur-md border border-neutral-200/80 dark:border-graphite-700 shadow-xl;
+            @apply bg-white/45 dark:bg-graphite-800/45 backdrop-blur-2xl backdrop-saturate-150 border border-white/75 dark:border-white/10;
+            box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.8), 0 12px 36px rgba(31, 59, 255, 0.08);
+        }
+        body.dark .glass {
+            box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.08), 0 12px 36px rgba(0, 0, 0, 0.45);
         }
     </style>
 </head>
@@ -91,8 +95,19 @@
       x-init="$watch('darkMode', val => localStorage.setItem('darkMode', val))" 
       :class="{ 'dark': darkMode }">
 
+    <!-- Global Glassmorphism Ambient Background -->
+    <div aria-hidden="true" class="fixed inset-0 -z-30 overflow-hidden pointer-events-none bg-white dark:bg-graphite-900 transition-colors duration-200">
+        <!-- Luminous Klein Blue & Ice-Cobalt ambient orbs -->
+        <div class="absolute -top-[18%] -left-[10%] w-[52vw] h-[52vw] max-w-[720px] max-h-[720px] rounded-full bg-klein-300/60 dark:bg-klein-600/30 blur-[85px]"></div>
+        <div class="absolute top-[10%] -right-[8%] w-[46vw] h-[46vw] max-w-[660px] max-h-[660px] rounded-full bg-klein-600/25 dark:bg-klein-500/25 blur-[95px]"></div>
+        <div class="absolute -bottom-[18%] left-[22%] w-[52vw] h-[52vw] max-w-[700px] max-h-[700px] rounded-full bg-klein-200/70 dark:bg-klein-800/30 blur-[105px]"></div>
+        <div class="absolute top-[48%] -left-[12%] w-[36vw] h-[36vw] max-w-[500px] max-h-[500px] rounded-full bg-graphite-300/25 dark:bg-black/45 blur-[100px]"></div>
+        <!-- Full-viewport frosted glass plane -->
+        <div class="absolute inset-0 bg-white/50 dark:bg-graphite-900/60 backdrop-blur-3xl backdrop-saturate-150 bg-gradient-to-br from-white/40 via-transparent to-klein-100/25 dark:from-white/[0.04] dark:via-transparent dark:to-klein-950/30"></div>
+    </div>
+
     <!-- Navbar -->
-    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/85 dark:bg-graphite-900/85 backdrop-blur-md border-b border-neutral-200/80 dark:border-graphite-700">
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/50 dark:bg-graphite-900/55 backdrop-blur-xl backdrop-saturate-150 border-b border-white/70 dark:border-white/10 shadow-sm shadow-klein-600/[0.04]">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-16 items-center">
                 <div class="flex-shrink-0 flex items-center">
