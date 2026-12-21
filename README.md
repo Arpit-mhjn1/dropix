@@ -98,7 +98,8 @@ To scale this project for production:
 - Integrate Stripe for premium storage tiers.
 
 ## Landing Page
-![Screenshot.png]
+<img width="947" height="475" alt="Screenshot" src="https://github.com/user-attachments/assets/a51de36f-bdb4-4543-ac56-5b2116efbd1b" />
+
 
 ## Credits
 Built by **Arpit Website & App Studio**.
