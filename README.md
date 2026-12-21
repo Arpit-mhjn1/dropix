@@ -97,5 +97,8 @@ To scale this project for production:
 - Replace local `uploads` storage with AWS S3 using `boto3`.
 - Integrate Stripe for premium storage tiers.
 
+## Landing Page
+![Screenshot.png]
+
 ## Credits
 Built by **Arpit Website & App Studio**.
