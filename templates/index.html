@@ -27,9 +27,15 @@
                 Dropix provides enterprise-grade security with a beautifully simple interface. Upload, organize, and share your files with anyone, anywhere.
             </p>
             <div class="flex flex-col sm:flex-row justify-center gap-4">
-                <a href="{{ url_for('register') }}" class="px-8 py-4 rounded-full bg-klein-600 hover:bg-klein-700 text-white text-lg font-semibold transition-all shadow-lg shadow-klein-600/25 hover:shadow-klein-600/40 hover:-translate-y-1">
-                    Get Started for Free
-                </a>
+                {% if current_user.is_authenticated %}
+                    <a href="{{ url_for('admin_dashboard' if current_user.role == 'admin' else 'dashboard') }}" class="px-8 py-4 rounded-full bg-klein-600 hover:bg-klein-700 text-white text-lg font-semibold transition-all shadow-lg shadow-klein-600/25 hover:shadow-klein-600/40 hover:-translate-y-1">
+                        Open Dashboard
+                    </a>
+                {% else %}
+                    <a href="{{ url_for('register') }}" class="px-8 py-4 rounded-full bg-klein-600 hover:bg-klein-700 text-white text-lg font-semibold transition-all shadow-lg shadow-klein-600/25 hover:shadow-klein-600/40 hover:-translate-y-1">
+                        Get Started for Free
+                    </a>
+                {% endif %}
                 <a href="#features" class="px-8 py-4 rounded-full bg-white/55 dark:bg-graphite-800/55 backdrop-blur-xl border border-white/80 dark:border-white/15 text-graphite-900 dark:text-white text-lg font-semibold hover:bg-white/80 dark:hover:bg-graphite-700/70 transition-all shadow-sm hover:shadow-md">
                     Explore Features
                 </a>
@@ -96,7 +102,7 @@
                         <!-- Sidebar -->
                         <aside class="md:col-span-1 flex flex-col justify-between gap-6 border-b md:border-b-0 md:border-r border-white/50 dark:border-white/10 pb-5 md:pb-0 md:pr-5">
                             <div class="space-y-4">
-                                <a href="{{ url_for('register') }}" class="w-full py-2.5 px-4 rounded-xl bg-klein-600 hover:bg-klein-700 text-white text-sm font-semibold flex items-center justify-center gap-2 shadow-md shadow-klein-600/25 transition-all hover:-translate-y-0.5">
+                                <a href="{{ url_for('dashboard') if current_user.is_authenticated else url_for('register') }}" class="w-full py-2.5 px-4 rounded-xl bg-klein-600 hover:bg-klein-700 text-white text-sm font-semibold flex items-center justify-center gap-2 shadow-md shadow-klein-600/25 transition-all hover:-translate-y-0.5">
                                     <i class="fa-solid fa-plus text-xs"></i> Upload File
                                 </a>
 
@@ -335,9 +341,15 @@
     <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
         <h2 class="text-4xl font-extrabold tracking-tight text-white mb-6">Ready to take control of your files?</h2>
         <p class="text-graphite-300 text-lg mb-10">Join thousands of users who trust Dropix for their cloud storage needs.</p>
-        <a href="{{ url_for('register') }}" class="inline-block px-8 py-4 rounded-full bg-klein-600 hover:bg-klein-500 text-white text-lg font-bold transition-all shadow-xl shadow-klein-600/30 hover:-translate-y-0.5">
-            Create Free Account
-        </a>
+        {% if current_user.is_authenticated %}
+            <a href="{{ url_for('admin_dashboard' if current_user.role == 'admin' else 'dashboard') }}" class="inline-block px-8 py-4 rounded-full bg-klein-600 hover:bg-klein-500 text-white text-lg font-bold transition-all shadow-xl shadow-klein-600/30 hover:-translate-y-0.5">
+                Go to Dashboard
+            </a>
+        {% else %}
+            <a href="{{ url_for('register') }}" class="inline-block px-8 py-4 rounded-full bg-klein-600 hover:bg-klein-500 text-white text-lg font-bold transition-all shadow-xl shadow-klein-600/30 hover:-translate-y-0.5">
+                Create Free Account
+            </a>
+        {% endif %}
     </div>
 </section>
 
