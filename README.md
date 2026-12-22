@@ -15,6 +15,7 @@ Dropix is a premium, full-stack cloud file sharing web application. It features 
 - **Layered Glassmorphism UI:** Global frosted-glass ambient backdrop, translucent `backdrop-blur` cards and navigation bar, and a radial frosted veil behind the hero headline.
 - **Refined Design System:** Built with a cohesive White (`#FFFFFF`), Graphite (`#1B1B1A`), and Klein Blue (`#1F3BFF`) palette paired with Google Fonts **Manrope** and bold/italic hero typography.
 - **Bento-Style Feature Showcase:** 3-card responsive Bento Grid on the landing page highlighting *Clean File Upload & Sync* (untruncated file rows & segmented storage gauge), *Security Vault* (AES-256 badge, rotating key visual & interactive zero-knowledge/password-link toggles), and *Speed & Global Edge* (`14 ms` live latency sparkline).
+- **Seamless Home Navigation & Session Persistence:** Authenticated `Home` navigation buttons in the navbar, user dashboard, and admin dashboard allow switching back to the landing page while keeping credentials and `Remember me` sessions active.
 
 ## Tech Stack
 
