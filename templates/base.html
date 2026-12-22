@@ -117,15 +117,19 @@
                     </a>
                 </div>
                 
-                <div class="hidden md:flex items-center space-x-6">
+                <div class="flex items-center space-x-3 md:space-x-6">
                     {% if current_user.is_authenticated %}
+                        <a href="{{ url_for('index') }}" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/70 dark:bg-graphite-800/70 border border-neutral-200/80 dark:border-white/10 text-xs sm:text-sm font-semibold text-graphite-900 dark:text-white hover:border-klein-600/40 hover:text-klein-600 dark:hover:text-klein-400 transition-colors shadow-sm">
+                            <i class="fa-solid fa-house text-xs text-klein-600 dark:text-klein-400"></i>
+                            <span>Home</span>
+                        </a>
                         {% if current_user.role == 'admin' %}
-                            <a href="{{ url_for('admin_dashboard') }}" class="text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Admin</a>
+                            <a href="{{ url_for('admin_dashboard') }}" class="hidden md:inline-block text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Admin</a>
                         {% else %}
-                            <a href="{{ url_for('dashboard') }}" class="text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Dashboard</a>
+                            <a href="{{ url_for('dashboard') }}" class="hidden md:inline-block text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Dashboard</a>
                         {% endif %}
-                        <div class="h-6 w-px bg-neutral-200 dark:bg-graphite-700"></div>
-                        <div class="flex items-center gap-3">
+                        <div class="hidden md:block h-6 w-px bg-neutral-200 dark:bg-graphite-700"></div>
+                        <div class="hidden md:flex items-center gap-3">
                             <div class="w-8 h-8 rounded-full bg-klein-600 flex items-center justify-center text-white font-bold shadow-sm">
                                 {{ current_user.username[0].upper() }}
                             </div>
@@ -133,10 +137,10 @@
                             <a href="{{ url_for('logout') }}" class="text-sm text-red-600 dark:text-red-400 hover:text-red-700 transition-colors ml-4"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
                         </div>
                     {% else %}
-                        <a href="{{ url_for('index') }}#features" class="text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Features</a>
-                        <a href="{{ url_for('index') }}#pricing" class="text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Pricing</a>
-                        <a href="{{ url_for('login') }}" class="text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Log in</a>
-                        <a href="{{ url_for('register') }}" class="px-5 py-2 rounded-full bg-klein-600 hover:bg-klein-700 text-white text-sm font-semibold transition-all shadow-lg shadow-klein-600/25 hover:shadow-klein-600/40 hover:-translate-y-0.5">Sign up</a>
+                        <a href="{{ url_for('index') }}#features" class="hidden md:inline-block text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Features</a>
+                        <a href="{{ url_for('index') }}#pricing" class="hidden md:inline-block text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Pricing</a>
+                        <a href="{{ url_for('login') }}" class="hidden md:inline-block text-sm font-medium text-graphite-600 dark:text-graphite-300 hover:text-klein-600 dark:hover:text-klein-400 transition-colors">Log in</a>
+                        <a href="{{ url_for('register') }}" class="hidden md:inline-block px-5 py-2 rounded-full bg-klein-600 hover:bg-klein-700 text-white text-sm font-semibold transition-all shadow-lg shadow-klein-600/25 hover:shadow-klein-600/40 hover:-translate-y-0.5">Sign up</a>
                     {% endif %}
                     
                     <!-- Dark Mode Toggle -->

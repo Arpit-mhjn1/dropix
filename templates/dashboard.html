@@ -13,7 +13,7 @@
             <h1 class="text-2xl font-extrabold text-graphite-900 dark:text-white">My Files</h1>
             <p class="text-sm text-graphite-500 dark:text-graphite-300">Manage and share your uploaded content</p>
         </div>
-        <div class="flex items-center gap-3">
+        <div class="flex flex-wrap items-center gap-3">
             <div class="relative">
                 <i class="fa-solid fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-graphite-400"></i>
                 <input type="text" x-model="searchQuery" placeholder="Search files..." class="pl-10 pr-4 py-2 border border-neutral-300 dark:border-graphite-700 rounded-lg bg-white dark:bg-graphite-800 text-graphite-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-klein-600 w-full md:w-64 transition-colors">
@@ -21,6 +21,9 @@
             <button @click="$refs.fileInput.click()" class="px-4 py-2 bg-klein-600 hover:bg-klein-700 text-white rounded-lg font-semibold text-sm flex items-center gap-2 transition-colors shadow-md shadow-klein-600/25">
                 <i class="fa-solid fa-cloud-arrow-up"></i> Upload
             </button>
+            <a href="{{ url_for('index') }}" class="px-4 py-2 bg-white/70 dark:bg-graphite-800/70 backdrop-blur-md border border-neutral-200 dark:border-white/10 hover:border-klein-600/40 text-graphite-900 dark:text-white rounded-lg font-semibold text-sm flex items-center gap-2 transition-colors shadow-sm">
+                <i class="fa-solid fa-arrow-left text-xs text-klein-600 dark:text-klein-400"></i> Home
+            </a>
             <form action="{{ url_for('upload_file') }}" method="POST" enctype="multipart/form-data" class="hidden" x-ref="uploadForm">
                 <input type="file" name="file" x-ref="fileInput" @change="$refs.uploadForm.submit()">
             </form>
