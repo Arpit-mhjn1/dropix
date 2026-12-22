@@ -41,253 +41,231 @@
                 </a>
             </div>
             
-            <!-- App Preview (Interactive Glassmorphism Workspace) -->
+            <!-- Bento-Style Feature Showcase -->
             <div id="hero-app-preview"
                  x-data="{
-                     activeTab: 'all',
-                     activeCategory: 'all',
-                     viewMode: 'grid',
-                     previewQuery: '',
                      copiedId: null,
-                     files: [
-                         { id: 1, name: 'Dropix_Architecture_v2.pdf', ext: 'PDF', category: 'docs', size: '4.8 MB', updated: '2m ago', status: 'Private', icon: 'fa-file-pdf', starred: true, shared: false, link: 'dropix.app/s/arch-v2' },
-                         { id: 2, name: 'Hero_3D_DNA_Render.png', ext: 'PNG', category: 'media', size: '12.4 MB', updated: '1h ago', status: 'Shared', icon: 'fa-image', starred: true, shared: true, link: 'dropix.app/s/dna-3d' },
-                         { id: 3, name: 'Design_System_Tokens.zip', ext: 'ZIP', category: 'design', size: '38.2 MB', updated: 'Yesterday', status: 'AES-256', icon: 'fa-file-zipper', starred: false, shared: true, link: 'dropix.app/s/tokens' },
-                         { id: 4, name: 'Studio_Workspace_UI.fig', ext: 'FIG', category: 'design', size: '21.6 MB', updated: '2d ago', status: 'Shared', icon: 'fa-layer-group', starred: true, shared: true, link: 'dropix.app/s/ui-kit' }
-                     ],
-                     get filteredFiles() {
-                         return this.files.filter(f => {
-                             if (this.activeTab === 'shared' && !f.shared) return false;
-                             if (this.activeTab === 'starred' && !f.starred) return false;
-                             if (this.activeTab === 'vault' && f.status !== 'AES-256' && f.status !== 'Private') return false;
-                             if (this.activeCategory !== 'all' && f.category !== this.activeCategory) return false;
-                             if (this.previewQuery.trim() && !f.name.toLowerCase().includes(this.previewQuery.trim().toLowerCase())) return false;
-                             return true;
-                         });
-                     },
-                     copyShare(id) {
+                     zeroKnowledge: true,
+                     passwordLink: true,
+                     copyItem(id) {
                          this.copiedId = id;
                          setTimeout(() => { if (this.copiedId === id) this.copiedId = null; }, 1800);
                      }
                  }"
                  class="mt-20 relative mx-auto w-full max-w-5xl text-left">
-                <div class="rounded-2xl overflow-hidden glass">
-                    <!-- Window Chrome -->
-                    <div class="bg-white/50 dark:bg-graphite-900/60 border-b border-white/60 dark:border-white/10 px-4 py-3 flex flex-wrap items-center justify-between gap-3 backdrop-blur-md">
-                        <div class="flex items-center gap-4">
-                            <div class="flex items-center gap-2">
-                                <span class="w-3 h-3 rounded-full bg-graphite-400/50"></span>
-                                <span class="w-3 h-3 rounded-full bg-graphite-400/50"></span>
-                                <span class="w-3 h-3 rounded-full bg-klein-600"></span>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+
+                    <!-- Card 1 (Large Left): Clean File Upload & Sync -->
+                    <div class="lg:col-span-7 rounded-2xl p-6 sm:p-7 glass flex flex-col justify-between gap-6">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-klein-600/10 dark:bg-klein-600/20 flex items-center justify-center text-klein-600 dark:text-klein-400">
+                                        <i class="fa-solid fa-cloud-arrow-up text-lg"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-graphite-900 dark:text-white leading-tight">Clean File Upload &amp; Sync</h3>
+                                        <p class="text-xs text-graphite-500 dark:text-graphite-300">Instant replication across every device</p>
+                                    </div>
+                                </div>
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-white/75 dark:bg-graphite-900/75 border border-white/80 dark:border-white/10 text-graphite-800 dark:text-neutral-200">
+                                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                                    Live Sync Active
+                                </span>
                             </div>
-                            <div class="hidden sm:flex items-center gap-2 text-xs font-medium text-graphite-500 dark:text-graphite-300 bg-white/60 dark:bg-graphite-800/70 px-3 py-1 rounded-full border border-white/70 dark:border-white/10">
-                                <i class="fa-solid fa-cloud text-klein-600 dark:text-klein-400"></i>
-                                <span>dropix.cloud</span>
-                                <span class="opacity-40">/</span>
-                                <span class="text-graphite-900 dark:text-white font-semibold">workspace</span>
+
+                            <!-- 3 Crisp File Rows (Full Untruncated Names) -->
+                            <div class="space-y-3">
+                                <!-- Row 1 -->
+                                <div class="p-3.5 sm:p-4 rounded-xl bg-white/65 dark:bg-graphite-900/60 border border-white/80 dark:border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:border-klein-600/35 transition-colors">
+                                    <div class="flex items-start sm:items-center gap-3.5">
+                                        <div class="w-10 h-10 rounded-xl bg-neutral-100 dark:bg-graphite-800 flex items-center justify-center text-graphite-800 dark:text-neutral-200 shrink-0">
+                                            <i class="fa-solid fa-file-pdf text-base"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm font-bold text-graphite-900 dark:text-white leading-snug">Q4 Product Architecture Spec.pdf</p>
+                                            <div class="flex flex-wrap items-center gap-2 mt-0.5 text-xs text-graphite-500 dark:text-graphite-300">
+                                                <span>4.8 MB</span>
+                                                <span class="opacity-40">&bull;</span>
+                                                <span class="inline-flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 font-semibold">
+                                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Synced 2s ago
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button type="button" @click="copyItem(1)" class="self-start sm:self-center px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/85 dark:bg-graphite-800 border border-neutral-200/80 dark:border-white/10 text-graphite-700 dark:text-neutral-200 hover:border-klein-600 hover:text-klein-600 transition-colors shrink-0">
+                                        <i class="fa-regular fa-copy mr-1"></i>
+                                        <span x-text="copiedId === 1 ? 'Copied!' : 'Share link'"></span>
+                                    </button>
+                                </div>
+
+                                <!-- Row 2 -->
+                                <div class="p-3.5 sm:p-4 rounded-xl bg-white/65 dark:bg-graphite-900/60 border border-white/80 dark:border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:border-klein-600/35 transition-colors">
+                                    <div class="flex items-start sm:items-center gap-3.5">
+                                        <div class="w-10 h-10 rounded-xl bg-klein-600/10 dark:bg-klein-600/20 flex items-center justify-center text-klein-600 dark:text-klein-400 shrink-0">
+                                            <i class="fa-solid fa-image text-base"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm font-bold text-graphite-900 dark:text-white leading-snug">Hero 3D Molecular Render.png</p>
+                                            <div class="flex flex-wrap items-center gap-2 mt-0.5 text-xs text-graphite-500 dark:text-graphite-300">
+                                                <span>12.4 MB</span>
+                                                <span class="opacity-40">&bull;</span>
+                                                <span class="inline-flex items-center gap-1.5 text-klein-600 dark:text-klein-400 font-semibold">
+                                                    <i class="fa-solid fa-arrows-rotate fa-spin text-[10px]"></i> Syncing 96%
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button type="button" @click="copyItem(2)" class="self-start sm:self-center px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/85 dark:bg-graphite-800 border border-neutral-200/80 dark:border-white/10 text-graphite-700 dark:text-neutral-200 hover:border-klein-600 hover:text-klein-600 transition-colors shrink-0">
+                                        <i class="fa-regular fa-copy mr-1"></i>
+                                        <span x-text="copiedId === 2 ? 'Copied!' : 'Share link'"></span>
+                                    </button>
+                                </div>
+
+                                <!-- Row 3 -->
+                                <div class="p-3.5 sm:p-4 rounded-xl bg-white/65 dark:bg-graphite-900/60 border border-white/80 dark:border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:border-klein-600/35 transition-colors">
+                                    <div class="flex items-start sm:items-center gap-3.5">
+                                        <div class="w-10 h-10 rounded-xl bg-neutral-100 dark:bg-graphite-800 flex items-center justify-center text-graphite-700 dark:text-neutral-300 shrink-0">
+                                            <i class="fa-solid fa-file-zipper text-base"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm font-bold text-graphite-900 dark:text-white leading-snug">Design System Tokens 2026.zip</p>
+                                            <div class="flex flex-wrap items-center gap-2 mt-0.5 text-xs text-graphite-500 dark:text-graphite-300">
+                                                <span>38.2 MB</span>
+                                                <span class="opacity-40">&bull;</span>
+                                                <span class="inline-flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 font-semibold">
+                                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Synced 1m ago
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button type="button" @click="copyItem(3)" class="self-start sm:self-center px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/85 dark:bg-graphite-800 border border-neutral-200/80 dark:border-white/10 text-graphite-700 dark:text-neutral-200 hover:border-klein-600 hover:text-klein-600 transition-colors shrink-0">
+                                        <i class="fa-regular fa-copy mr-1"></i>
+                                        <span x-text="copiedId === 3 ? 'Copied!' : 'Share link'"></span>
+                                    </button>
+                                </div>
                             </div>
                         </div>
-                        <div class="flex items-center gap-2.5 text-xs">
-                            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-klein-600/10 dark:bg-klein-600/20 text-klein-600 dark:text-klein-400 font-semibold">
-                                <i class="fa-solid fa-shield-halved text-[11px]"></i> AES-256
-                            </span>
-                            <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/60 dark:bg-graphite-800/70 text-graphite-700 dark:text-neutral-200 border border-white/70 dark:border-white/10 font-medium">
-                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Live Sync
-                            </span>
+
+                        <!-- Clean Storage Gauge -->
+                        <div class="p-4 rounded-xl bg-white/60 dark:bg-graphite-900/60 border border-white/75 dark:border-white/10">
+                            <div class="flex items-center justify-between text-xs font-semibold mb-2.5">
+                                <span class="text-graphite-900 dark:text-white">Cloud Storage Gauge</span>
+                                <span class="text-graphite-600 dark:text-graphite-300"><strong class="text-graphite-900 dark:text-white">14.2 GB</strong> / 50 GB (28%)</span>
+                            </div>
+                            <div class="w-full h-2.5 rounded-full bg-neutral-200/80 dark:bg-graphite-700 overflow-hidden flex gap-0.5">
+                                <div class="h-full w-[12%] bg-klein-600 rounded-l-full" title="Media"></div>
+                                <div class="h-full w-[9%] bg-klein-400" title="Documents"></div>
+                                <div class="h-full w-[7%] bg-graphite-700 dark:bg-neutral-300 rounded-r-full" title="Archives"></div>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-4 mt-2.5 text-[11px] text-graphite-500 dark:text-graphite-300">
+                                <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-klein-600"></span> Media 6.1 GB</span>
+                                <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-klein-400"></span> Docs 4.6 GB</span>
+                                <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-graphite-700 dark:bg-neutral-300"></span> Archives 3.5 GB</span>
+                            </div>
                         </div>
                     </div>
 
-                    <!-- Workspace Body -->
-                    <div class="p-4 md:p-6 grid grid-cols-1 md:grid-cols-4 gap-6 bg-white/35 dark:bg-graphite-900/45 backdrop-blur-md">
-                        <!-- Sidebar -->
-                        <aside class="md:col-span-1 flex flex-col justify-between gap-6 border-b md:border-b-0 md:border-r border-white/50 dark:border-white/10 pb-5 md:pb-0 md:pr-5">
-                            <div class="space-y-4">
-                                <a href="{{ url_for('dashboard') if current_user.is_authenticated else url_for('register') }}" class="w-full py-2.5 px-4 rounded-xl bg-klein-600 hover:bg-klein-700 text-white text-sm font-semibold flex items-center justify-center gap-2 shadow-md shadow-klein-600/25 transition-all hover:-translate-y-0.5">
-                                    <i class="fa-solid fa-plus text-xs"></i> Upload File
-                                </a>
+                    <!-- Right Column (Cards 2 & 3 Stacked) -->
+                    <div class="lg:col-span-5 flex flex-col gap-5">
 
-                                <nav class="grid grid-cols-2 md:grid-cols-1 gap-1.5">
-                                    <button type="button" @click="activeTab = 'all'"
-                                            class="w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors"
-                                            :class="activeTab === 'all' ? 'bg-klein-600/12 dark:bg-klein-600/25 text-klein-600 dark:text-klein-400 font-semibold' : 'text-graphite-600 dark:text-graphite-300 hover:bg-white/50 dark:hover:bg-graphite-800/60'">
-                                        <span class="flex items-center gap-2.5"><i class="fa-solid fa-folder-open w-4 text-center"></i> All Files</span>
-                                        <span class="text-[11px] px-1.5 py-0.5 rounded-md bg-white/70 dark:bg-graphite-800 text-graphite-700 dark:text-neutral-200">4</span>
-                                    </button>
-                                    <button type="button" @click="activeTab = 'shared'"
-                                            class="w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors"
-                                            :class="activeTab === 'shared' ? 'bg-klein-600/12 dark:bg-klein-600/25 text-klein-600 dark:text-klein-400 font-semibold' : 'text-graphite-600 dark:text-graphite-300 hover:bg-white/50 dark:hover:bg-graphite-800/60'">
-                                        <span class="flex items-center gap-2.5"><i class="fa-solid fa-link w-4 text-center"></i> Shared Links</span>
-                                        <span class="text-[11px] px-1.5 py-0.5 rounded-md bg-white/70 dark:bg-graphite-800 text-graphite-700 dark:text-neutral-200">3</span>
-                                    </button>
-                                    <button type="button" @click="activeTab = 'starred'"
-                                            class="w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors"
-                                            :class="activeTab === 'starred' ? 'bg-klein-600/12 dark:bg-klein-600/25 text-klein-600 dark:text-klein-400 font-semibold' : 'text-graphite-600 dark:text-graphite-300 hover:bg-white/50 dark:hover:bg-graphite-800/60'">
-                                        <span class="flex items-center gap-2.5"><i class="fa-regular fa-star w-4 text-center"></i> Starred</span>
-                                        <span class="text-[11px] px-1.5 py-0.5 rounded-md bg-white/70 dark:bg-graphite-800 text-graphite-700 dark:text-neutral-200">3</span>
-                                    </button>
-                                    <button type="button" @click="activeTab = 'vault'"
-                                            class="w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors"
-                                            :class="activeTab === 'vault' ? 'bg-klein-600/12 dark:bg-klein-600/25 text-klein-600 dark:text-klein-400 font-semibold' : 'text-graphite-600 dark:text-graphite-300 hover:bg-white/50 dark:hover:bg-graphite-800/60'">
-                                        <span class="flex items-center gap-2.5"><i class="fa-solid fa-lock w-4 text-center"></i> Encrypted</span>
-                                        <span class="text-[11px] px-1.5 py-0.5 rounded-md bg-white/70 dark:bg-graphite-800 text-graphite-700 dark:text-neutral-200">2</span>
-                                    </button>
-                                </nav>
-                            </div>
+                        <!-- Card 2 (Top Right): Security Vault (Dark-mode contrast card) -->
+                        <div class="rounded-2xl p-6 bg-graphite-900 dark:bg-graphite-950 border border-white/15 text-white shadow-2xl relative overflow-hidden flex-1 flex flex-col justify-between gap-5">
+                            <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-klein-600/30 blur-3xl pointer-events-none"></div>
 
-                            <!-- Storage Widget -->
-                            <div class="hidden md:block p-3.5 rounded-xl bg-white/60 dark:bg-graphite-800/65 border border-white/75 dark:border-white/10 backdrop-blur-md">
-                                <div class="flex items-center justify-between text-xs mb-2">
-                                    <span class="font-semibold text-graphite-900 dark:text-white">Storage</span>
-                                    <span class="text-graphite-500 dark:text-graphite-300 font-medium">28%</span>
+                            <div class="flex items-start justify-between gap-4 relative z-10">
+                                <div>
+                                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold tracking-wide bg-klein-600/25 border border-klein-400/40 text-klein-300 mb-3">
+                                        <i class="fa-solid fa-shield-halved text-[10px]"></i> AES-256 ENCRYPTED
+                                    </span>
+                                    <h3 class="text-lg font-extrabold text-white leading-tight">Security Vault</h3>
+                                    <p class="text-xs text-graphite-300 mt-1">Hardware-backed key rotation before upload</p>
                                 </div>
-                                <div class="w-full h-2 rounded-full bg-neutral-200/80 dark:bg-graphite-700 overflow-hidden mb-2">
-                                    <div class="h-full w-[28%] rounded-full bg-klein-600 dark:bg-klein-400"></div>
-                                </div>
-                                <p class="text-[11px] text-graphite-500 dark:text-graphite-300">14.2 GB of 50 GB used</p>
-                            </div>
-                        </aside>
 
-                        <!-- Main Workspace Area -->
-                        <div class="md:col-span-3 space-y-5">
-                            <!-- Top Controls: Search + Category Filter + View Toggle -->
-                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                                <div class="relative flex-1 max-w-xs">
-                                    <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-xs text-graphite-400"></i>
-                                    <input type="text" x-model="previewQuery" placeholder="Search workspace..."
-                                           class="w-full pl-8 pr-3 py-2 text-xs rounded-xl bg-white/65 dark:bg-graphite-800/70 border border-white/75 dark:border-white/10 text-graphite-900 dark:text-white placeholder-graphite-400 focus:outline-none focus:ring-2 focus:ring-klein-600/40">
-                                </div>
-                                <div class="flex items-center justify-between sm:justify-end gap-2">
-                                    <div class="flex items-center gap-1 p-1 rounded-xl bg-white/55 dark:bg-graphite-800/60 border border-white/70 dark:border-white/10 text-[11px] font-semibold">
-                                        <button type="button" @click="activeCategory = 'all'" class="px-2.5 py-1 rounded-lg transition-colors" :class="activeCategory === 'all' ? 'bg-graphite-900 text-white dark:bg-white dark:text-graphite-900' : 'text-graphite-600 dark:text-graphite-300 hover:text-graphite-900'">All</button>
-                                        <button type="button" @click="activeCategory = 'design'" class="px-2.5 py-1 rounded-lg transition-colors" :class="activeCategory === 'design' ? 'bg-graphite-900 text-white dark:bg-white dark:text-graphite-900' : 'text-graphite-600 dark:text-graphite-300 hover:text-graphite-900'">Design</button>
-                                        <button type="button" @click="activeCategory = 'docs'" class="px-2.5 py-1 rounded-lg transition-colors" :class="activeCategory === 'docs' ? 'bg-graphite-900 text-white dark:bg-white dark:text-graphite-900' : 'text-graphite-600 dark:text-graphite-300 hover:text-graphite-900'">Docs</button>
-                                        <button type="button" @click="activeCategory = 'media'" class="px-2.5 py-1 rounded-lg transition-colors" :class="activeCategory === 'media' ? 'bg-graphite-900 text-white dark:bg-white dark:text-graphite-900' : 'text-graphite-600 dark:text-graphite-300 hover:text-graphite-900'">Media</button>
-                                    </div>
-                                    <div class="flex items-center gap-1 p-1 rounded-xl bg-white/55 dark:bg-graphite-800/60 border border-white/70 dark:border-white/10 text-xs">
-                                        <button type="button" @click="viewMode = 'grid'" class="p-1.5 rounded-lg transition-colors" :class="viewMode === 'grid' ? 'bg-klein-600 text-white' : 'text-graphite-500 dark:text-graphite-300'" title="Grid view"><i class="fa-solid fa-grip"></i></button>
-                                        <button type="button" @click="viewMode = 'list'" class="p-1.5 rounded-lg transition-colors" :class="viewMode === 'list' ? 'bg-klein-600 text-white' : 'text-graphite-500 dark:text-graphite-300'" title="List view"><i class="fa-solid fa-list"></i></button>
+                                <!-- Animated Lock & Rotating Key Ring -->
+                                <div class="relative w-14 h-14 flex items-center justify-center shrink-0">
+                                    <svg class="w-14 h-14 animate-[spin_9s_linear_infinite]" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+                                        <circle cx="28" cy="28" r="24" stroke="rgba(91,112,255,0.45)" stroke-width="1.5" stroke-dasharray="5 4" />
+                                        <circle cx="28" cy="4" r="3" fill="#5B70FF" />
+                                    </svg>
+                                    <div class="absolute inset-2 rounded-full bg-klein-600/20 border border-klein-500/40 flex items-center justify-center">
+                                        <i class="fa-solid text-sm transition-all" :class="zeroKnowledge ? 'fa-lock text-klein-300' : 'fa-key text-white'"></i>
                                     </div>
                                 </div>
                             </div>
 
-                            <!-- Quick Stats Strip -->
-                            <div class="grid grid-cols-3 gap-3">
-                                <div class="p-3 rounded-xl bg-white/60 dark:bg-graphite-800/60 border border-white/75 dark:border-white/10 backdrop-blur-md">
-                                    <p class="text-[11px] font-medium text-graphite-500 dark:text-graphite-300">Total Files</p>
-                                    <div class="flex items-baseline justify-between mt-0.5">
-                                        <span class="text-base sm:text-lg font-extrabold text-graphite-900 dark:text-white">1,248</span>
-                                        <span class="hidden sm:inline text-[11px] font-semibold text-klein-600 dark:text-klein-400">+18 today</span>
+                            <!-- Interactive Vault Toggles -->
+                            <div class="space-y-2.5 relative z-10">
+                                <button type="button" @click="zeroKnowledge = !zeroKnowledge"
+                                        class="w-full p-3 rounded-xl bg-white/[0.06] hover:bg-white/[0.1] border border-white/10 flex items-center justify-between gap-3 text-left transition-colors">
+                                    <div class="flex items-center gap-2.5">
+                                        <i class="fa-solid fa-user-shield text-xs text-klein-400"></i>
+                                        <div>
+                                            <p class="text-xs font-semibold text-white">Zero-knowledge mode</p>
+                                            <p class="text-[11px] text-graphite-300" x-text="zeroKnowledge ? 'Keys stay on your device' : 'Standard server keys'"></p>
+                                        </div>
+                                    </div>
+                                    <div class="w-10 h-5 rounded-full p-0.5 transition-colors shrink-0" :class="zeroKnowledge ? 'bg-klein-600' : 'bg-graphite-600'">
+                                        <div class="w-4 h-4 rounded-full bg-white transition-transform" :class="zeroKnowledge ? 'translate-x-5' : 'translate-x-0'"></div>
+                                    </div>
+                                </button>
+
+                                <button type="button" @click="passwordLink = !passwordLink"
+                                        class="w-full p-3 rounded-xl bg-white/[0.06] hover:bg-white/[0.1] border border-white/10 flex items-center justify-between gap-3 text-left transition-colors">
+                                    <div class="flex items-center gap-2.5">
+                                        <i class="fa-solid fa-key text-xs text-klein-400"></i>
+                                        <div>
+                                            <p class="text-xs font-semibold text-white">Password-protected link</p>
+                                            <p class="text-[11px] text-graphite-300" x-text="passwordLink ? 'Passcode required on open' : 'Anyone with link can view'"></p>
+                                        </div>
+                                    </div>
+                                    <div class="w-10 h-5 rounded-full p-0.5 transition-colors shrink-0" :class="passwordLink ? 'bg-klein-600' : 'bg-graphite-600'">
+                                        <div class="w-4 h-4 rounded-full bg-white transition-transform" :class="passwordLink ? 'translate-x-5' : 'translate-x-0'"></div>
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 (Bottom Right): Speed & Global Edge -->
+                        <div class="rounded-2xl p-6 glass flex flex-col justify-between gap-4">
+                            <div class="flex items-start justify-between gap-3">
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-klein-600 dark:text-klein-400 mb-1">Speed &amp; Global Edge</p>
+                                    <div class="flex items-baseline gap-2.5">
+                                        <span class="text-4xl font-extrabold tracking-tight text-graphite-900 dark:text-white">14 ms</span>
+                                        <span class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full">Edge Latency</span>
                                     </div>
                                 </div>
-                                <div class="p-3 rounded-xl bg-white/60 dark:bg-graphite-800/60 border border-white/75 dark:border-white/10 backdrop-blur-md">
-                                    <p class="text-[11px] font-medium text-graphite-500 dark:text-graphite-300">Share Links</p>
-                                    <div class="flex items-baseline justify-between mt-0.5">
-                                        <span class="text-base sm:text-lg font-extrabold text-graphite-900 dark:text-white">24</span>
-                                        <span class="hidden sm:inline text-[11px] font-semibold text-emerald-600 dark:text-emerald-400">Active</span>
-                                    </div>
-                                </div>
-                                <div class="p-3 rounded-xl bg-white/60 dark:bg-graphite-800/60 border border-white/75 dark:border-white/10 backdrop-blur-md">
-                                    <p class="text-[11px] font-medium text-graphite-500 dark:text-graphite-300">Edge Latency</p>
-                                    <div class="flex items-baseline justify-between mt-0.5">
-                                        <span class="text-base sm:text-lg font-extrabold text-graphite-900 dark:text-white">14 ms</span>
-                                        <span class="hidden sm:inline text-[11px] font-semibold text-graphite-500 dark:text-graphite-300">Encrypted</span>
-                                    </div>
-                                </div>
+                                <span class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-white/70 dark:bg-graphite-900/70 border border-white/80 dark:border-white/10 text-[11px] font-semibold text-graphite-700 dark:text-neutral-200 shrink-0">
+                                    <span class="relative flex h-2.5 w-2.5">
+                                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-klein-600 opacity-75"></span>
+                                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-klein-600"></span>
+                                    </span>
+                                    Global PoP
+                                </span>
                             </div>
 
-                            <!-- Quick Access Folders -->
-                            <div>
-                                <div class="flex items-center justify-between mb-2.5">
-                                    <span class="text-xs font-bold uppercase tracking-wider text-graphite-500 dark:text-graphite-300">Folders</span>
-                                    <span class="text-[11px] text-klein-600 dark:text-klein-400 font-semibold">3 workspaces</span>
-                                </div>
-                                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                                    <div class="p-3 rounded-xl bg-white/60 dark:bg-graphite-800/65 border border-white/75 dark:border-white/10 backdrop-blur-md flex items-center gap-3 hover:border-klein-600/35 transition-colors">
-                                        <div class="w-9 h-9 rounded-lg bg-klein-600/10 dark:bg-klein-600/20 flex items-center justify-center text-klein-600 dark:text-klein-400 shrink-0">
-                                            <i class="fa-solid fa-folder text-sm"></i>
-                                        </div>
-                                        <div class="min-w-0">
-                                            <p class="text-xs font-bold text-graphite-900 dark:text-white truncate">Product UI Kit</p>
-                                            <p class="text-[11px] text-graphite-500 dark:text-graphite-300">14 files · 128 MB</p>
-                                        </div>
-                                    </div>
-                                    <div class="p-3 rounded-xl bg-white/60 dark:bg-graphite-800/65 border border-white/75 dark:border-white/10 backdrop-blur-md flex items-center gap-3 hover:border-klein-600/35 transition-colors">
-                                        <div class="w-9 h-9 rounded-lg bg-graphite-900 dark:bg-white flex items-center justify-center text-white dark:text-graphite-900 shrink-0">
-                                            <i class="fa-solid fa-folder-tree text-sm"></i>
-                                        </div>
-                                        <div class="min-w-0">
-                                            <p class="text-xs font-bold text-graphite-900 dark:text-white truncate">Client Handoff</p>
-                                            <p class="text-[11px] text-graphite-500 dark:text-graphite-300">32 files · 1.4 GB</p>
-                                        </div>
-                                    </div>
-                                    <div class="p-3 rounded-xl bg-white/60 dark:bg-graphite-800/65 border border-white/75 dark:border-white/10 backdrop-blur-md flex items-center gap-3 hover:border-klein-600/35 transition-colors">
-                                        <div class="w-9 h-9 rounded-lg bg-klein-600 flex items-center justify-center text-white shrink-0">
-                                            <i class="fa-solid fa-shield-halved text-sm"></i>
-                                        </div>
-                                        <div class="min-w-0">
-                                            <p class="text-xs font-bold text-graphite-900 dark:text-white truncate">Brand Vault</p>
-                                            <p class="text-[11px] text-graphite-500 dark:text-graphite-300">19 files · 420 MB</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Recent Files (Grid or List Mode) -->
-                            <div>
-                                <div class="flex items-center justify-between mb-2.5">
-                                    <span class="text-xs font-bold uppercase tracking-wider text-graphite-500 dark:text-graphite-300">Recent Files</span>
-                                    <span class="text-[11px] text-graphite-500 dark:text-graphite-300" x-text="filteredFiles.length + ' items'"></span>
-                                </div>
-
-                                <!-- Grid View -->
-                                <div x-show="viewMode === 'grid'" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                                    <template x-for="item in filteredFiles" :key="item.id">
-                                        <div class="p-3.5 rounded-xl bg-white/65 dark:bg-graphite-800/65 border border-white/80 dark:border-white/10 backdrop-blur-md flex items-center justify-between gap-3 hover:border-klein-600/40 transition-all group">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <div class="w-10 h-10 rounded-xl bg-neutral-100/90 dark:bg-graphite-900/80 border border-white/70 dark:border-white/10 flex items-center justify-center shrink-0">
-                                                    <i class="fa-solid text-base" :class="[item.icon, item.shared ? 'text-klein-600 dark:text-klein-400' : 'text-graphite-700 dark:text-neutral-200']"></i>
-                                                </div>
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-graphite-900 dark:text-white truncate" x-text="item.name"></p>
-                                                    <p class="text-[11px] text-graphite-500 dark:text-graphite-300" x-text="item.size + ' · ' + item.updated"></p>
-                                                </div>
-                                            </div>
-                                            <div class="flex items-center gap-2 shrink-0">
-                                                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold"
-                                                      :class="item.status === 'Shared' ? 'bg-klein-600/12 text-klein-600 dark:bg-klein-600/25 dark:text-klein-400' : 'bg-graphite-900/10 text-graphite-700 dark:bg-white/10 dark:text-neutral-200'"
-                                                      x-text="item.status"></span>
-                                                <button type="button" @click="copyShare(item.id)"
-                                                        class="px-2 py-1 rounded-lg text-[11px] font-semibold bg-white/80 dark:bg-graphite-900/80 border border-neutral-200/80 dark:border-white/10 text-graphite-700 dark:text-neutral-200 hover:border-klein-600 hover:text-klein-600 transition-colors">
-                                                    <i class="fa-regular fa-copy mr-1"></i>
-                                                    <span x-text="copiedId === item.id ? 'Copied!' : 'Link'"></span>
-                                                </button>
-                                            </div>
-                                        </div>
-                                    </template>
-                                </div>
-
-                                <!-- List View -->
-                                <div x-show="viewMode === 'list'" class="rounded-xl bg-white/60 dark:bg-graphite-800/65 border border-white/80 dark:border-white/10 backdrop-blur-md divide-y divide-white/60 dark:divide-white/10 overflow-hidden" style="display: none;">
-                                    <template x-for="item in filteredFiles" :key="item.id">
-                                        <div class="px-4 py-2.5 flex items-center justify-between gap-3 text-xs hover:bg-white/50 dark:hover:bg-graphite-700/40 transition-colors">
-                                            <div class="flex items-center gap-2.5 min-w-0">
-                                                <i class="fa-solid" :class="[item.icon, item.shared ? 'text-klein-600 dark:text-klein-400' : 'text-graphite-700 dark:text-neutral-200']"></i>
-                                                <span class="font-semibold text-graphite-900 dark:text-white truncate" x-text="item.name"></span>
-                                            </div>
-                                            <div class="flex items-center gap-4 shrink-0 text-[11px] text-graphite-500 dark:text-graphite-300">
-                                                <span class="hidden sm:inline" x-text="item.size"></span>
-                                                <span x-text="item.status"></span>
-                                                <button type="button" @click="copyShare(item.id)" class="text-klein-600 dark:text-klein-400 font-semibold hover:underline" x-text="copiedId === item.id ? 'Copied!' : 'Copy link'"></button>
-                                            </div>
-                                        </div>
-                                    </template>
-                                </div>
-
-                                <div x-show="filteredFiles.length === 0" class="p-6 rounded-xl bg-white/50 dark:bg-graphite-800/50 border border-white/70 dark:border-white/10 text-center text-xs text-graphite-500 dark:text-graphite-300" style="display: none;">
-                                    No matching files in this filter — clear search or pick "All".
+                            <!-- Subtle Live Sparkline Graph -->
+                            <div class="relative pt-1">
+                                <svg class="w-full h-16 overflow-visible" viewBox="0 0 280 64" fill="none" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="edgeSparkGrad" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
+                                            <stop offset="0%" stop-color="#1F3BFF" stop-opacity="0.28" />
+                                            <stop offset="100%" stop-color="#1F3BFF" stop-opacity="0" />
+                                        </linearGradient>
+                                    </defs>
+                                    <path d="M0 46 C 28 42, 42 28, 70 32 C 98 36, 114 20, 142 24 C 170 28, 188 16, 218 20 C 242 23, 256 14, 272 14 L 272 64 L 0 64 Z" fill="url(#edgeSparkGrad)" />
+                                    <path d="M0 46 C 28 42, 42 28, 70 32 C 98 36, 114 20, 142 24 C 170 28, 188 16, 218 20 C 242 23, 256 14, 272 14" stroke="#1F3BFF" stroke-width="2.5" stroke-linecap="round" />
+                                    <circle cx="272" cy="14" r="6" fill="#1F3BFF" fill-opacity="0.22" class="animate-pulse" />
+                                    <circle cx="272" cy="14" r="3.5" fill="#1F3BFF" stroke="#FFFFFF" stroke-width="1.5" />
+                                </svg>
+                                <div class="flex items-center justify-between text-[11px] text-graphite-500 dark:text-graphite-300 mt-1">
+                                    <span>Mumbai 12ms &bull; Frankfurt 14ms</span>
+                                    <span class="font-semibold text-graphite-800 dark:text-neutral-200">99.99% uptime</span>
                                 </div>
                             </div>
                         </div>
+
                     </div>
                 </div>
             </div>
