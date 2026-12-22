@@ -11,7 +11,7 @@ Dropix is a premium, full-stack cloud file sharing web application. It features 
 - **Admin Panel:** Separate dashboard for administrators to monitor users, files, and total storage across the platform.
 - **Responsive Design:** Beautiful, fast, and mobile-friendly UI built with Tailwind CSS.
 - **Dark Mode:** Built-in dark mode support.
-- **3D Molecular DNA Hero Background:** Custom HTML5 Canvas 3D space-filling B-DNA double helix constrained to the above-the-fold hero section.
+- **3D Molecular DNA Hero & Dashboard Background:** Custom HTML5 Canvas 3D space-filling B-DNA double helix powered by a shared `static/js/dna-bg.js` renderer across both the above-the-fold hero section and the user dashboard.
 - **Layered Glassmorphism UI:** Global frosted-glass ambient backdrop, translucent `backdrop-blur` cards and navigation bar, and a radial frosted veil behind the hero headline.
 - **Refined Design System:** Built with a cohesive White (`#FFFFFF`), Graphite (`#1B1B1A`), and Klein Blue (`#1F3BFF`) palette paired with Google Fonts **Manrope** and bold/italic hero typography.
 - **Bento-Style Feature Showcase:** 3-card responsive Bento Grid on the landing page highlighting *Clean File Upload & Sync* (untruncated file rows & segmented storage gauge), *Security Vault* (AES-256 badge, rotating key visual & interactive zero-knowledge/password-link toggles), and *Speed & Global Edge* (`14 ms` live latency sparkline).
@@ -78,6 +78,10 @@ dropix/
 ├── README.md              # Project documentation
 │
 ├── uploads/               # Directory where user files are securely stored
+│
+├── static/
+│   └── js/
+│       └── dna-bg.js      # Shared 3D molecular DNA canvas renderer
 │
 └── templates/             # HTML Templates
     ├── base.html          # Base layout, Navbar, Footer
