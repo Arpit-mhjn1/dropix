@@ -1,7 +1,12 @@
 {% extends "base.html" %}
 
 {% block content %}
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8" x-data="dashboard()">
+<!-- Dashboard DNA Strand Background -->
+<div id="dashboard-dna-wrapper" aria-hidden="true" class="fixed inset-0 -z-20 overflow-hidden pointer-events-none">
+    <canvas id="dashboard-dna-canvas" class="w-full h-full opacity-45 dark:opacity-55"></canvas>
+</div>
+
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 relative z-10" x-data="dashboard()">
     <!-- Dashboard Header -->
     <div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
         <div>
@@ -187,7 +192,15 @@
     </div>
 </div>
 
+<script src="{{ url_for('static', filename='js/dna-bg.js') }}"></script>
 <script>
+    window.initDropixDnaBg({
+        canvasId: 'dashboard-dna-canvas',
+        startYRatio: 0.18,
+        endYRatio: 0.88,
+        maxRadius: 150
+    });
+
     document.addEventListener('alpine:init', () => {
         Alpine.data('dashboard', () => ({
             searchQuery: '',
