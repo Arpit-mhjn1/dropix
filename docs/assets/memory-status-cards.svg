@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 190" width="100%">
+  <rect width="840" height="190" rx="18" fill="#1B1B1A"/>
+  <text x="28" y="34" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#5B70FF" letter-spacing="1.2">PROJECT MEMORY &amp; HANDOFF TELEMETRY</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">Single Source of Truth &#8212; Session Context Snapshot</text>
+
+  <!-- Stat Card 1 -->
+  <rect x="28" y="76" width="184" height="88" rx="12" fill="#242422" stroke="#3D3D3A"/>
+  <text x="44" y="102" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#A8A49B">LIVE ENDPOINT</text>
+  <text x="44" y="128" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">Render Web App</text>
+  <text x="44" y="148" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5B70FF">dropix-6267.onrender.com</text>
+
+  <!-- Stat Card 2 -->
+  <rect x="228" y="76" width="184" height="88" rx="12" fill="#242422" stroke="#3D3D3A"/>
+  <text x="244" y="102" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#A8A49B">STORAGE &amp; QUOTA</text>
+  <text x="244" y="128" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">5 GB / User</text>
+  <text x="244" y="148" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#D4D4D8">500 MB max per upload</text>
+
+  <!-- Stat Card 3 -->
+  <rect x="428" y="76" width="184" height="88" rx="12" fill="#242422" stroke="#3D3D3A"/>
+  <text x="444" y="102" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#A8A49B">KNOWN CONSTRAINT</text>
+  <text x="444" y="128" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">Ephemeral Disk</text>
+  <text x="444" y="148" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#D4D4D8">SQLite + local uploads/</text>
+
+  <!-- Stat Card 4 -->
+  <rect x="628" y="76" width="184" height="88" rx="12" fill="#1F3BFF"/>
+  <text x="644" y="102" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#DCE2FF">NEXT SCALE STEP</text>
+  <text x="644" y="128" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">Postgres + S3</text>
+  <text x="644" y="148" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#EEF1FF">Persistent production DB</text>
+</svg>
