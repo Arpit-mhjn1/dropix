@@ -76,7 +76,16 @@ dropix/
 │
 ├── app.py                 # Main application logic and routes
 ├── models.py              # Database models (User, File)
-├── README.md              # Project documentation
+├── README.md              # Project overview and quickstart
+│
+├── docs/                  # Single source of truth documentation
+│   ├── PRD.md             # Product Requirements Document
+│   ├── ARCHITECTURE.md    # System architecture & database schema
+│   ├── DESIGN.md          # Design system & component specs
+│   ├── RULES.md           # Engineering & AI collaboration rules
+│   ├── TASKS.md           # Phased development plan
+│   ├── MEMORY.md          # Living session handoff & context
+│   └── assets/            # Visual SVG cards embedded in docs
 │
 ├── uploads/               # Directory where user files are securely stored
 │
@@ -93,6 +102,17 @@ dropix/
     ├── admin.html         # Admin Monitoring Panel
     └── shared.html        # Public File Download Page
 ```
+
+## Documentation (`docs/`)
+
+| Document | Purpose |
+| :--- | :--- |
+| [Product Requirements (PRD)](./docs/PRD.md) | Product overview, target users, MVP scope, metrics, and risks |
+| [System Architecture](./docs/ARCHITECTURE.md) | Stack, data flows, SQLAlchemy schema, security, and `.env` setup |
+| [Design System](./docs/DESIGN.md) | Klein Blue & Graphite color tokens, Manrope typography, Glassmorphism, and Dark Mode |
+| [Collaboration Rules](./docs/RULES.md) | Coding standards, RBAC/security guardrails, testing, and AI workflow rules |
+| [Development Plan (Tasks)](./docs/TASKS.md) | 9-phase breakdown and progress tracker |
+| [Project Memory](./docs/MEMORY.md) | Current status snapshot, key decisions, known issues, and handoff log |
 
 ## Deployed Link
 Deployed on Render: https://dropix-6267.onrender.com/
