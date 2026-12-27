@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 245" width="100%">
+  <rect width="840" height="245" rx="18" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <text x="28" y="34" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1F3BFF" letter-spacing="1.2">DROPIX DESIGN SYSTEM TOKENS</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#1B1B1A">Brand Color Swatches &amp; Typography Specimen (Manrope)</text>
+
+  <!-- Swatch 1 -->
+  <rect x="28" y="76" width="124" height="142" rx="14" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <rect x="38" y="86" width="104" height="72" rx="10" fill="#1F3BFF"/>
+  <text x="38" y="178" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B1B1A">Klein Blue</text>
+  <text x="38" y="194" font-family="monospace" font-size="11" fill="#5C5B57">#1F3BFF</text>
+  <text x="38" y="209" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#787670">Primary CTAs &amp; Brand</text>
+
+  <!-- Swatch 2 -->
+  <rect x="164" y="76" width="124" height="142" rx="14" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <rect x="174" y="86" width="104" height="72" rx="10" fill="#1B1B1A"/>
+  <text x="174" y="178" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B1B1A">Graphite</text>
+  <text x="174" y="194" font-family="monospace" font-size="11" fill="#5C5B57">#1B1B1A</text>
+  <text x="174" y="209" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#787670">Ink &amp; Dark Canvas</text>
+
+  <!-- Swatch 3 -->
+  <rect x="300" y="76" width="124" height="142" rx="14" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <rect x="310" y="86" width="104" height="72" rx="10" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <text x="310" y="178" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B1B1A">Pure White</text>
+  <text x="310" y="194" font-family="monospace" font-size="11" fill="#5C5B57">#FFFFFF</text>
+  <text x="310" y="209" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#787670">Light Canvas &amp; Glass</text>
+
+  <!-- Swatch 4 -->
+  <rect x="436" y="76" width="124" height="142" rx="14" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <rect x="446" y="86" width="104" height="72" rx="10" fill="#5C5B57"/>
+  <text x="446" y="178" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B1B1A">Muted Ink</text>
+  <text x="446" y="194" font-family="monospace" font-size="11" fill="#5C5B57">#5C5B57</text>
+  <text x="446" y="209" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#787670">Secondary Copy</text>
+
+  <!-- Swatch 5: Typography Specimen -->
+  <rect x="572" y="76" width="240" height="142" rx="14" fill="#EEF1FF" stroke="#DCE2FF"/>
+  <text x="590" y="102" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1F3BFF">TYPOGRAPHY &#183; 1 FONT</text>
+  <text x="590" y="150" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="40" font-weight="800" fill="#1B1B1A">Aa</text>
+  <text x="652" y="138" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#1B1B1A">Manrope</text>
+  <text x="652" y="156" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5C5B57">Weights 300 &#8211; 800</text>
+  <text x="590" y="188" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#1B1B1A">Securely store &amp; share</text>
+  <text x="590" y="205" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#1F3BFF">Glassmorphism + 3D DNA</text>
+</svg>
