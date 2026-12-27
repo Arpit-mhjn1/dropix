@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 250" width="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFF"/>
+      <stop offset="100%" stop-color="#EEF1FF"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1F3BFF" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  <rect width="840" height="250" rx="18" fill="url(#bgGrad)" stroke="#DCE2FF" stroke-width="1"/>
+
+  <text x="28" y="36" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1F3BFF" letter-spacing="1.2">DROPIX CORE PRODUCT PILLARS</text>
+  <text x="28" y="58" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#1B1B1A">Secure Cloud File Sharing &amp; Storage Platform</text>
+
+  <!-- Card 1 -->
+  <g filter="url(#cardShadow)">
+    <rect x="28" y="78" width="184" height="146" rx="14" fill="#FFFFFF" stroke="#E5E5E5"/>
+    <rect x="44" y="94" width="34" height="34" rx="10" fill="#EEF1FF"/>
+    <text x="61" y="116" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#1F3BFF">01</text>
+    <text x="44" y="152" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B1B1A">Drag &amp; Drop Upload</text>
+    <text x="44" y="172" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5C5B57">UUID collision-safe storage</text>
+    <text x="44" y="188" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5C5B57">500 MB max file payload</text>
+    <rect x="44" y="202" width="64" height="6" rx="3" fill="#1F3BFF"/>
+  </g>
+
+  <!-- Card 2 -->
+  <g filter="url(#cardShadow)">
+    <rect x="228" y="78" width="184" height="146" rx="14" fill="#1B1B1A"/>
+    <rect x="244" y="94" width="34" height="34" rx="10" fill="#1F3BFF"/>
+    <text x="261" y="116" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">02</text>
+    <text x="244" y="152" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Auth &amp; Role Access</text>
+    <text x="244" y="172" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#A8A49B">PBKDF2-SHA256 hashing</text>
+    <text x="244" y="188" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#A8A49B">User &amp; Admin isolation</text>
+    <rect x="244" y="202" width="76" height="6" rx="3" fill="#5B70FF"/>
+  </g>
+
+  <!-- Card 3 -->
+  <g filter="url(#cardShadow)">
+    <rect x="428" y="78" width="184" height="146" rx="14" fill="#FFFFFF" stroke="#E5E5E5"/>
+    <rect x="444" y="94" width="34" height="34" rx="10" fill="#EEF1FF"/>
+    <text x="461" y="116" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#1F3BFF">03</text>
+    <text x="444" y="152" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B1B1A">Instant Share Links</text>
+    <text x="444" y="172" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5C5B57">Unique UUID /s/&lt;link&gt;</text>
+    <text x="444" y="188" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5C5B57">One-click public download</text>
+    <rect x="444" y="202" width="58" height="6" rx="3" fill="#1F3BFF"/>
+  </g>
+
+  <!-- Card 4 -->
+  <g filter="url(#cardShadow)">
+    <rect x="628" y="78" width="184" height="146" rx="14" fill="#FFFFFF" stroke="#E5E5E5"/>
+    <rect x="644" y="94" width="34" height="34" rx="10" fill="#EEF1FF"/>
+    <text x="661" y="116" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#1F3BFF">04</text>
+    <text x="644" y="152" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B1B1A">Admin Oversight</text>
+    <text x="644" y="172" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5C5B57">User &amp; upload telemetry</text>
+    <text x="644" y="188" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5C5B57">5 GB quota monitoring</text>
+    <rect x="644" y="202" width="68" height="6" rx="3" fill="#1B1B1A"/>
+  </g>
+</svg>
