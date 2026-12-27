@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="100%">
+  <rect width="840" height="220" rx="18" fill="#F8FAFF" stroke="#DCE2FF"/>
+  <text x="28" y="34" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1F3BFF" letter-spacing="1.2">ENGINEERING &amp; AI COLLABORATION GUARDRAILS</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#1B1B1A">Core Working Rules for Human Developers &amp; AI Assistants</text>
+
+  <!-- Card 1 -->
+  <rect x="28" y="76" width="184" height="118" rx="14" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <circle cx="48" cy="100" r="10" fill="#1F3BFF"/>
+  <text x="48" y="104" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="800" fill="#FFFFFF">1</text>
+  <text x="66" y="104" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B1B1A">Docs Before Code</text>
+  <text x="40" y="132" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5C5B57">Read PRD, Architecture,</text>
+  <text x="40" y="148" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5C5B57">and Design tokens first.</text>
+  <text x="40" y="172" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1F3BFF">ZERO ASSUMPTIONS</text>
+
+  <!-- Card 2 -->
+  <rect x="228" y="76" width="184" height="118" rx="14" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <circle cx="248" cy="100" r="10" fill="#1B1B1A"/>
+  <text x="248" y="104" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="800" fill="#FFFFFF">2</text>
+  <text x="266" y="104" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B1B1A">DRY &amp; Focused Diffs</text>
+  <text x="240" y="132" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5C5B57">Share JS/CSS helpers.</text>
+  <text x="240" y="148" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5C5B57">Keep edits tightly scoped.</text>
+  <text x="240" y="172" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1B1B1A">MINIMAL COMPLEXITY</text>
+
+  <!-- Card 3 -->
+  <rect x="428" y="76" width="184" height="118" rx="14" fill="#1B1B1A"/>
+  <circle cx="448" cy="100" r="10" fill="#1F3BFF"/>
+  <text x="448" y="104" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="800" fill="#FFFFFF">3</text>
+  <text x="466" y="104" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Security First</text>
+  <text x="440" y="132" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#D4D4D8">Enforce RBAC, ownership,</text>
+  <text x="440" y="148" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#D4D4D8">UUID keys &amp; sanitization.</text>
+  <text x="440" y="172" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#5B70FF">NO SECRETS IN GIT</text>
+
+  <!-- Card 4 -->
+  <rect x="628" y="76" width="184" height="118" rx="14" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <circle cx="648" cy="100" r="10" fill="#1F3BFF"/>
+  <text x="648" y="104" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="800" fill="#FFFFFF">4</text>
+  <text x="666" y="104" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B1B1A">Verify &amp; Sync</text>
+  <text x="640" y="132" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5C5B57">Run route/lint checks</text>
+  <text x="640" y="148" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5C5B57">then update TASKS &amp; MEM.</text>
+  <text x="640" y="172" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1F3BFF">EVIDENCE ALWAYS</text>
+</svg>
