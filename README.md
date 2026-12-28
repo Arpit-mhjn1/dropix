@@ -117,6 +117,7 @@ dropix/
 ## Deployed Link
 Deployed on Render: https://dropix-6267.onrender.com/
 
+
 ## Dropix Architecture
 [![Architecture diagram of arpit-mhjn1/dropix](https://gitdiagram.com/arpit-mhjn1/dropix/diagram.png)](https://gitdiagram.com/arpit-mhjn1/dropix?utm_source=readme&utm_medium=picture)
 
